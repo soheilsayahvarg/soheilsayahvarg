@@ -49,8 +49,9 @@ Use them to check your work, not to replace it. The lab staff have seen these fi
 
 ---
 
-Also: co-founder of [Resonance](https://resonanceoly.ir), an online Physics Olympiad school
-for students who have no selective high school near them, and a teaching assistant at Sharif
+Also: Head of the Artificial Intelligence Olympiad Department at AE High School (upper-secondary
+division); co-founder of [Resonance](https://resonanceoly.ir), an online Physics Olympiad school
+for students who have no selective high school near them; and a teaching assistant at Sharif
 with 19 course-semester appointments, including appointments for Fall 2026.
 
 📫 soheilsayahvarg@gmail.com
