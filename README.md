@@ -3,8 +3,8 @@
 Computer Engineering undergraduate at Sharif University of Technology, Tehran. GPA 19.45/20,
 ranked 15th among 184 students.
 
-I work on inference and approximation under uncertainty — sampling from distributions that
-cannot be computed directly, and estimation for decision-making under partial observability.
+My main interests are theoretical machine learning, statistical learning theory,
+reinforcement learning and bandit theory, and probabilistic sampling and inference.
 
 ---
 
