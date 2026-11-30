@@ -3,6 +3,8 @@
 Computer Engineering undergraduate at Sharif University of Technology, Tehran. GPA 19.45/20,
 ranked 15th among 184 students.
 
+CVs: [Master Academic CV](https://soheilsayahvarg.github.io/CV.pdf) · [Research CV](https://soheilsayahvarg.github.io/Research-CV.pdf) · [Email CV](https://soheilsayahvarg.github.io/Email-CV.pdf)
+
 My main interests are theoretical machine learning, statistical learning theory,
 reinforcement learning and bandit theory, and probabilistic sampling and inference.
 
@@ -14,10 +16,10 @@ The confounded-POMDP implementation and results are public. The language-model m
 
 | | |
 | --- | --- |
-| **SWIFT-PGL: Finite-Particle PIMH Correctness and Diagnostic Trade-offs for Reward-Tilted Language Models** | Data Science and Machine Learning Lab (DML), Sharif. Sampling from a reward-tilted language model exactly in distribution rather than approximately, via a particle-Gibbs ladder over a batched proposal chain. Supervised by Dr. Ali Rostami, in Prof. Hamid R. Rabiee's group. Manuscript in preparation. |
-| **Sequential optimization and decision-making under uncertainty** | Remote research collaboration with Prof. Rui Gao, started September 2026. Study problem formulations, numerical optimization methods, and diagnostic experiments for an open research problem. |
-| **Bandit literature review and problem formulation** | Sharif University of Technology, started September 2026, under the supervision of Dr. Amir Najafi. Reviewing batched bandits, privacy-constrained linear bandits, and misspecified kernelized bandit optimization. |
-| [**Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection**](https://arxiv.org/abs/2611.36443) | First-author arXiv preprint and case study of heuristic pessimistic selection in confounded POMDPs. Adding a logged-data behavior-clone candidate reduced largest-sample mean regret from 0.1814 to 0.0363 (20 seeds); with calibration fixed across five new environments, regret fell from 0.2607 to 0.0396. Reward reversal harmed selection in 4/5 environments. An International Stroke Trial one-decision illustration is not clinical validation. This does not refute proximal-RL guarantees. [Code and reproduction artifacts](https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps). Workshop submission planned after further revision. |
+| **SWIFT-PGL: Finite-Particle PIMH Correctness and Diagnostic Trade-offs for Reward-Tilted Language Models** | Data Science and Machine Learning Lab (DML), Sharif. Study finite-particle PIMH correctness and diagnostics; the design uses PIMH as its base, with conditional-SMC / Particle Gibbs rectification and a staged-tilt ladder. Measured log-evidence noise scaling across a 32× sequence-length range, rejecting the assumed rate. Supervised by Dr. Ali Rostami in Prof. Hamid R. Rabiee's group. First-author manuscript in preparation. |
+| **Sequential optimization and decision-making under uncertainty** | Remote collaboration with Prof. Rui Gao (UT Austin), started September 2026. Study policy-based primal-dual methods for finite-horizon multistage stochastic programming in production and inventory planning; implement numerical methods and diagnostics. |
+| **Batched, privacy-constrained, and misspecified bandits** | Sharif University of Technology, started September 2026, supervised by Dr. Amir Najafi. Preliminary theoretical results for the two-arm setting; exploring general-K extensions. |
+| [**Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection**](https://arxiv.org/abs/2611.36443) | First-author arXiv preprint on a heuristic selector for confounded POMDPs. At N=128,000, adding a logged-data behavior clone reduced mean regret from 0.1814 to 0.0363 (20 seeds); with calibration fixed, the reduction replicated across five additional environments (0.2607 to 0.0396). [Code and reproduction artifacts](https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps). Workshop submission planned after further revision. |
 
 ---
 
@@ -50,8 +52,8 @@ Use them to check your work, not to replace it. The lab staff have seen these fi
 ---
 
 Also: Head of the Artificial Intelligence Olympiad Department at AE High School (upper-secondary
-division); co-founder of [Resonance](https://resonanceoly.ir), an online Physics Olympiad school
+division; since November 2026); co-founder of [Resonance](https://resonanceoly.ir), an online Physics Olympiad school
 for students who have no selective high school near them; and a teaching assistant at Sharif
-with 19 course-semester appointments, including appointments for Fall 2026.
+with 19 course-term appointments through Fall 2026.
 
 📫 soheilsayahvarg@gmail.com
