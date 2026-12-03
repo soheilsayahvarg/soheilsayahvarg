@@ -3,7 +3,7 @@
 Computer Engineering undergraduate at Sharif University of Technology, Tehran. GPA 19.45/20,
 ranked 15th among 184 students.
 
-CVs: [Master Academic CV](https://soheilsayahvarg.github.io/CV.pdf) · [Research CV](https://soheilsayahvarg.github.io/Research-CV.pdf) · [Email CV](https://soheilsayahvarg.github.io/Email-CV.pdf)
+CVs: [Research CV](https://soheilsayahvarg.github.io/Research-CV.pdf) · [Email CV](https://soheilsayahvarg.github.io/Email-CV.pdf)
 
 My main interests are theoretical machine learning, statistical learning theory,
 reinforcement learning and bandit theory, and probabilistic sampling and inference.
